@@ -1,1 +1,1 @@
-Welcome to the redis wiki!
+redis使用规范  https://www.cnblogs.com/Luke-Me/p/8946134.html
